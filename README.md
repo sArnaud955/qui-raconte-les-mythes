@@ -1,6 +1,7 @@
 # Qui raconte les mythes et les légendes à l'ère de l'IA ?
 
 Mon projet de scrollytelling sur mobile, à partir de l'article de Jade Lefeuvre paru dans *Fisheye Immersive* le 25 septembre 2026.
+
 Atelier de projet - 2e année Web - ICAN Paris - 2026-2027 - Arnaud Sahat.
 
 Version de la soutenance, 15/12/2026.
@@ -50,4 +51,4 @@ Le site est fait pour être lu sur mobile. Il s'adapte à l'écran du téléphon
 
 - Texte : Jade Lefeuvre, « Qui raconte les mythes et les légendes à l'ère de l'intelligence artificielle ? », Fisheye Immersive, 2026.
 - Images : The Cuca © Hanna Inaiáh - Volcanic Studies © Interspecifics. Utilisées dans un cadre pédagogique.
-- Typos : Lazzer et Reckless Neue en versions d'essai, pour un projet étudiant sans usage commercial.
+- Typos : Lazzer et Reckless Neue en versions d'essai.
